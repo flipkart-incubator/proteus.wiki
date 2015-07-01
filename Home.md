@@ -1,6 +1,3 @@
-Proteus : Wiki
-===
-
 # Using a LayoutBuilder
 
 A `LayoutBuilder` is used to build views from a [layout](layout) `JsonObject`. To get an instance of a `LayoutBuilder` create a new instance of `LayoutBuilderFactory`. This factory returns singleton instances of different types LayoutBuilders.There are 3 types of builders:
