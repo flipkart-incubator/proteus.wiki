@@ -1,4 +1,4 @@
-# Using a LayoutBuilder
+### Using a LayoutBuilder
 
 A `LayoutBuilder` is used to build views from a [layout](layout) `JsonObject`. To get an instance of a `LayoutBuilder` create a new instance of `LayoutBuilderFactory`. This factory returns singleton instances of different types LayoutBuilders.There are 3 types of builders:
 
@@ -10,21 +10,21 @@ LayoutBuilderFactory layoutBuilderFactory = new LayoutBuilderFactory();
 * <a href="#dplb">DataParsingLayoutBuilder</a>
 * <a href="#dvlb">DataAndViewParsingLayoutBuilder</a>
 
-## <a name="slb">SimpleLayoutBuilder</a>
+#### <a name="slb">SimpleLayoutBuilder</a>
 
 ```java
 // get the instance of the SimpleLayoutBuilder
 layoutBuilder = layoutBuilderFactory.getSimpleLayoutBuilder(Context context);
 ```
 
-## <a name="dplb">DataParsingLayoutBuilder</a>
+#### <a name="dplb">DataParsingLayoutBuilder</a>
 
 ```java
 // get the instance of the SimpleLayoutBuilder
 layoutBuilder = layoutBuilderFactory.getDataParsingLayoutBuilder(Context context);
 ```
 
-## <a name="dvlb">DataAndViewParsingLayoutBuilder</a>
+#### <a name="dvlb">DataAndViewParsingLayoutBuilder</a>
 
 ```java
 // get the instance of the DataAndViewParsingLayoutBuilder
