@@ -1,10 +1,12 @@
 ### Getting a LayoutBuilder
 
-A `LayoutBuilder` is used to build views from a [layout](Layout) `JsonObject`. To get an instance of a `LayoutBuilder` create a new instance of `LayoutBuilderFactory`. This factory returns singleton instances of different types LayoutBuilders.There are 3 types of builders:
+A `LayoutBuilder` is used to build views from a [Proteus Layout](Layout) `JsonObject`. To get an instance of a `LayoutBuilder` create a new instance of `LayoutBuilderFactory`.
 
 ```java
 LayoutBuilderFactory layoutBuilderFactory = new LayoutBuilderFactory();
 ```
+
+This factory returns singleton instances of different types LayoutBuilders.There are 3 types of builders:
 
 * SimpleLayoutBuilder
 
@@ -29,11 +31,11 @@ layoutBuilder = layoutBuilderFactory
                                                              JsonObject viewProvider);
 ```
 
-Here the `viewProvider` contains the set super set of [layouts](Layout) which will be used to serve [layouts](Layout) for [unknown view types]().
+Here the `viewProvider` contains the set super set of [Proteus Layouts](Layout) which will be used to serve [Proteus Layouts]](Layout) for [unknown view types](#uvt).
 
 ### Building Views
 
-Call the `LayoutBuilder.build` method to build a [ProteusView](ProteusView) from a [layout](Layout) JsonObject.
+Call the `LayoutBuilder.build` method to build a [ProteusView](ProteusView) from a [Proteus Layout](Layout) JsonObject.
 
 ```java
 ProteusView proteusView = layoutBuilder.build(parentView, layoutJsonObject, null, 0);
@@ -72,9 +74,15 @@ Example layout JSON
 }
 ```
 
+### <a name="uvt">Unhanding unknown view types and attributes</a>
+
+After going through the [Proteus Layouts](Layout) wiki you know that only a sub set of standard Android Views and their respective attributes have been added and handled within Proteus. There are two ways to handle custom view types and attributes:
+
+* Use the `LayoutBuilderCallback` interface;
+* Register your `ViewParser` with that instances of the `LayoutBuilder`
+
 **Related:**
 
 * [Layouts](Layout)
 * [ProteusView](ProteusView)
-
 
