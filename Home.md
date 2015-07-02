@@ -1,4 +1,4 @@
-### Using a LayoutBuilder
+### Getting a LayoutBuilder
 
 A `LayoutBuilder` is used to build views from a [layout](layout) `JsonObject`. To get an instance of a `LayoutBuilder` create a new instance of `LayoutBuilderFactory`. This factory returns singleton instances of different types LayoutBuilders.There are 3 types of builders:
 
@@ -30,3 +30,51 @@ layoutBuilder = layoutBuilderFactory
 ```
 
 Here the `viewProvider` contains the set super set of [layouts](layout) which will be used to serve [layouts](layout) for [unknown view types]().
+
+### Building Views
+
+Call the `LayoutBuilder.build` method to build a [ProteusView](ProteusView) from a [layout](layout) JsonObject.
+
+```java
+ProteusView proteusView = layoutBuilder.build(parentView, layoutJsonObject, null, 0);
+```
+
+* **parent**     The intended parent view for the View that will be built.
+* **layout**     The JsonObject which represents the layout for the View that will be built.
+* **data**       The JsonObject which will be used to [bind data](data-binding) to the View. (pass null for `SimpleLayoutBuilder`.
+* **childIndex** The index of this view in its parent (pass 0 as default).
+
+Do get the `View` built by the LayoutBuilder call `ProteusView.getView`.
+
+```java
+View view = proteusView.getView();
+```
+
+Example layout JSON
+
+```json
+{
+  "type": "LinearLayout",
+  "layout_width": "match_parent",
+  "layout_height": "wrap_content",
+  "background": "#ffffff",
+  "orientation": "vertical",
+  "padding": "16dp",
+  "children": [
+    {
+      "type": "TextView",
+      "layout_width": "wrap_content",
+      "layout_height": "wrap_content",
+      "layout": "Hello World",
+      "textColor": "#444444"
+    }
+  ]
+}
+```
+
+**Related:**
+
+* [Layouts](layout)
+* [ProteusView](ProteusView)
+
+
