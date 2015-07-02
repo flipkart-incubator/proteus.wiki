@@ -1,6 +1,6 @@
 ### Getting a LayoutBuilder
 
-A `LayoutBuilder` is used to build views from a [layout](layout) `JsonObject`. To get an instance of a `LayoutBuilder` create a new instance of `LayoutBuilderFactory`. This factory returns singleton instances of different types LayoutBuilders.There are 3 types of builders:
+A `LayoutBuilder` is used to build views from a [layout](Layout) `JsonObject`. To get an instance of a `LayoutBuilder` create a new instance of `LayoutBuilderFactory`. This factory returns singleton instances of different types LayoutBuilders.There are 3 types of builders:
 
 ```java
 LayoutBuilderFactory layoutBuilderFactory = new LayoutBuilderFactory();
@@ -29,11 +29,11 @@ layoutBuilder = layoutBuilderFactory
                                                              JsonObject viewProvider);
 ```
 
-Here the `viewProvider` contains the set super set of [layouts](layout) which will be used to serve [layouts](layout) for [unknown view types]().
+Here the `viewProvider` contains the set super set of [layouts](Layout) which will be used to serve [layouts](Layout) for [unknown view types]().
 
 ### Building Views
 
-Call the `LayoutBuilder.build` method to build a [ProteusView](ProteusView) from a [layout](layout) JsonObject.
+Call the `LayoutBuilder.build` method to build a [ProteusView](ProteusView) from a [layout](Layout) JsonObject.
 
 ```java
 ProteusView proteusView = layoutBuilder.build(parentView, layoutJsonObject, null, 0);
@@ -74,7 +74,7 @@ Example layout JSON
 
 **Related:**
 
-* [Layouts](layout)
+* [Layouts](Layout)
 * [ProteusView](ProteusView)
 
 
