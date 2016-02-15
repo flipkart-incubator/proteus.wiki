@@ -1,34 +1,25 @@
 ### Getting a LayoutBuilder
 
-A `LayoutBuilder` is used to build views from a [Proteus Layout](Layout) `JsonObject`. To get an instance of a `LayoutBuilder` create a new instance of `LayoutBuilderFactory`.
+A `LayoutBuilder` is used to build all the `Views` in Proteus. To get an instance of a `LayoutBuilder` create a new instance of `LayoutBuilderFactory`. The factory returns singleton instances of different types LayoutBuilders.
 
 ```java
 LayoutBuilderFactory layoutBuilderFactory = new LayoutBuilderFactory();
 ```
 
-This factory returns singleton instances of different types LayoutBuilders.There are 3 types of builders:
+There are 3 types of builders:
 
 * SimpleLayoutBuilder
-
-```java
-// get the instance of the SimpleLayoutBuilder
-layoutBuilder = layoutBuilderFactory.getSimpleLayoutBuilder(Context context);
-```
-
 * DataParsingLayoutBuilder
+* DataAndViewParsinLayoutBuilder
 
 ```java
-// get the instance of the SimpleLayoutBuilder
-layoutBuilder = layoutBuilderFactory.getDataParsingLayoutBuilder(Context context);
-```
+LayoutBuilder builder;
 
-* DataAndViewParsingLayoutBuilder
+builder = layoutBuilderFactory.getSimpleLayoutBuilder();
 
-```java
-// get the instance of the DataAndViewParsingLayoutBuilder
-layoutBuilder = layoutBuilderFactory
-                         .getDataAndViewParsingLayoutBuilder(Context context, 
-                                                             JsonObject viewProvider);
+builder = layoutBuilderFactory.getDataParsingLayoutBuilder();
+
+builder = layoutBuilderFactory.getDataAndViewParsingLayoutBuilder(Map<String, JsonObject> viewProvider);
 ```
 
 Here the `viewProvider` contains the set super set of [Proteus Layouts](Layout) which will be used to serve [Proteus Layouts]](Layout) for [unknown view types](#uvt).
