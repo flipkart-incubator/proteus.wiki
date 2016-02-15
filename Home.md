@@ -1,4 +1,4 @@
-### Getting a LayoutBuilder
+## Getting Started
 
 A `LayoutBuilder` is used to build all the `Views` in Proteus. To get an instance of a `LayoutBuilder` create a new instance of `LayoutBuilderFactory`. The factory returns singleton instances of different types LayoutBuilders.
 
@@ -6,7 +6,7 @@ A `LayoutBuilder` is used to build all the `Views` in Proteus. To get an instanc
 LayoutBuilderFactory layoutBuilderFactory = new LayoutBuilderFactory();
 ```
 
-There are 3 types of builders:
+### There are 3 types of builders:
 
 * SimpleLayoutBuilder
 * DataParsingLayoutBuilder
@@ -22,28 +22,18 @@ builder = layoutBuilderFactory.getDataParsingLayoutBuilder();
 builder = layoutBuilderFactory.getDataAndViewParsingLayoutBuilder(Map<String, JsonObject> viewProvider);
 ```
 
-Here the `viewProvider` contains the set super set of [Proteus Layouts](Layout) which will be used to serve [Proteus Layouts]](Layout) for [unknown view types](#uvt).
-
 ### Building Views
 
-Call the `LayoutBuilder.build` method to build a [ProteusView](ProteusView) from a [Proteus Layout](Layout) JsonObject.
-
 ```java
-ProteusView proteusView = layoutBuilder.build(parentView, layoutJsonObject, null, 0);
+ProteusView view = builder.build(parent, layout, data, styles -1);
 ```
 
-* **parent**     The intended parent view for the View that will be built.
-* **layout**     The JsonObject which represents the layout for the View that will be built.
-* **data**       The JsonObject which will be used to [bind data](data-binding) to the View. (pass null for `SimpleLayoutBuilder`.
-* **childIndex** The index of this view in its parent (pass 0 as default).
+* **parent**     The parent view whose `LayoutParams` the `ProteusView` will inherit.
+* **layout**     The `JsonObject` layout for the View.
+* **data**       The `JsonObject` data for Data Bindings. (null for `SimpleLayoutBuilder`)
+* **childIndex** The `Data Index` of the view. (-1 for none).
 
-Do get the `View` built by the LayoutBuilder call `ProteusView.getView`.
-
-```java
-View view = proteusView.getView();
-```
-
-Example layout JSON
+#### Sample Layout
 
 ```json
 {
@@ -65,15 +55,15 @@ Example layout JSON
 }
 ```
 
-### <a name="uvt">Unhanding unknown view types and attributes</a>
+#### Sample Data
 
-After going through the [Proteus Layouts](Layout) wiki you know that only a sub set of standard Android Views and their respective attributes have been added and handled within Proteus. There are two ways to handle custom view types and attributes:
-
-* Use the `LayoutBuilderCallback` interface;
-* Register your `ViewParser` with that instances of the `LayoutBuilder`
-
-**Related:**
-
-* [Layouts](Layout)
-* [ProteusView](ProteusView)
+```json
+{
+  "profile": {
+    "name" : "John Doe",
+    "level" : "9",
+    "credits" : 24031
+  }
+}
+```
 
