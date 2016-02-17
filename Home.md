@@ -33,7 +33,7 @@ ProteusView view = builder.build(parent, layout, data, styles -1);
 * **data**       The `JsonObject` data for Data Bindings. (null for `SimpleLayoutBuilder`)
 * **childIndex** The `Data Index` of the view. (-1 for none).
 
-#### Sample Layout
+#### [Sample Layout](Layout)
 
 ```json
 {
