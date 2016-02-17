@@ -1,2 +1,0 @@
-[Layouts](Layouts)
-* Components(Components)
