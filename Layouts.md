@@ -23,3 +23,7 @@ A proteus layout is a `json object` where `keys` are view attributes and `values
 
 * **`type`**: The type of view to create. *Must be a string*
 * **`children`**: The children of this view. *Must be an array*
+
+---
+[Supported View Types]()
+[Supported Attributes]()
