@@ -31,7 +31,7 @@ ProteusView view = builder.build(parent, layout, data, styles -1);
 * **parent**     The parent view whose `LayoutParams` the `ProteusView` will inherit.
 * **layout**     The `JsonObject` layout for the View.
 * **data**       The `JsonObject` data for Data Bindings. (null for `SimpleLayoutBuilder`)
-* **childIndex** The `Data Index` of the view. (-1 for none).
+* **index**      The `Data Index` of the view. (-1 for none).
 
 #### Sample Layout
 
