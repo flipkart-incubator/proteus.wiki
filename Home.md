@@ -10,7 +10,7 @@ LayoutBuilderFactory layoutBuilderFactory = new LayoutBuilderFactory();
 
 * SimpleLayoutBuilder
 * DataParsingLayoutBuilder
-* DataAndViewParsinLayoutBuilder
+* DataAndViewParsingLayoutBuilder
 
 ```java
 LayoutBuilder builder;
