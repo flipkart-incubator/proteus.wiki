@@ -23,4 +23,4 @@ A proteus layout is a `json object` where `keys` are view attributes and `values
 * **`children`**: The children of this view.
 
 ---
-[see types and attributes](types)
+**Next: [Components](Components)**
