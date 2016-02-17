@@ -1,5 +1,3 @@
-## Getting Started
-
 A `LayoutBuilder` is used to build all the `Views` in Proteus. To get an instance of a `LayoutBuilder` create a new instance of `LayoutBuilderFactory`. The factory returns singleton instances of different types LayoutBuilders.
 
 ```java
