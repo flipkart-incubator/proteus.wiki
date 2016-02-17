@@ -1,5 +1,3 @@
-## Structure of Proteus Layouts
-
 A proteus layout is a `json object` where `keys` are view attributes and `values` are values that will assigned to that view attribute.
 
 ```json
@@ -26,4 +24,5 @@ A proteus layout is a `json object` where `keys` are view attributes and `values
 
 ---
 [Supported View Types]()
+
 [Supported Attributes]()
