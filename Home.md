@@ -67,6 +67,6 @@ ProteusView view = builder.build(parent, layout, data, styles -1);
 }
 ```
 
-#### Next
 
-* [Layouts](Layouts)
+
+**Next: [Layouts](Layouts)**
