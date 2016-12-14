@@ -1,3 +1,3 @@
+## Overview
 
-
-**Proteus** takes in a [Layout](layout) and [Data](data) and returns a [ProteusView](Proteus-View) which can be attached to any `ViewGroup`.
+**Proteus** is meant to be a drop-in replacement to Android’s XML **`LayoutInflater`**. Built in order to modify your apps user interface, without a release. You can host your **`layouts`** on a server and send them over the wire instead of bundling them in your APK.
