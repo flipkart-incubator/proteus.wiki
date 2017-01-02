@@ -1,9 +1,8 @@
 **In-Depth Guide**
 
-* [Overview](Home)
-* [Data](Data)
 * [Layouts](Layouts)
     - [Supported Components](Components)
+* [Data](Data)
 * [Data Bindings](Data-Bindings)
 * [Proteus View](Proteus-View)
 * [Layout Builder](Layout-Builder)
