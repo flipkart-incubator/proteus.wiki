@@ -1,1 +1,1 @@
-`data` is also a `JsonObject`, which is used to bind data to the views inflated by the `LayoutBuilder`. If you don't wish to bind any data simple pass an empty `JsonObject` i.e. `new JsonObject()`.
+`data` is also a `JsonObject`, which is used to bind data to the views inflated by the `LayoutBuilder`. If you don't wish to bind any data simply pass an empty `JsonObject` i.e. `new JsonObject()`.
