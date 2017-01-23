@@ -1,5 +1,6 @@
 **In-Depth Guide**
 
+* [Frequently Asked Questions](Frequently-asked-questions)
 * [Layouts](Layouts)
     - [Supported Components](Components)
 * [Data](Data)
