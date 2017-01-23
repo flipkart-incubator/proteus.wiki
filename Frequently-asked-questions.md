@@ -20,7 +20,7 @@ React native can substantially change the way you do android development. The AP
 Performance was one of the key elements which was not compromised in Proteus. The current benchmarks show that its pretty close to `LayoutInflater`. We are working on a new version which will improve performance significantly.
 
 ## Why JSON, why not something else ?
-JSON is a ubiquitously used by most apps. In the near future, the core of Proteus will not depend on any format. JSON will be one of the formats supported out of the box, and new formats can be plugged in easily.
+JSON is ubiquitously used by most apps. In the near future, the core of Proteus will not depend on any format. JSON will be one of the formats supported out of the box, and new formats can be plugged in easily.
 
 ## Will there be scripting support ?
 No. Right now, scripting support is not being evaluated. [Data bindings and formatters](Data-Bindings) should solve most use cases. If these do not meet your requirements, [React-native](https://facebook.github.io/react-native/) looks like a perfect match.
