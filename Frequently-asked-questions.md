@@ -8,7 +8,7 @@ As per [Google documentation](https://developer.android.com/reference/android/vi
 ## What about the Java code ?
 Since Proteus just replaces `LayoutInflater`, you still have to write Java code as you usually do. The only difference being `findViewById`. For regular XMLs Android's AAPT will generate a R file containing all the IDs. For proteus, all you have to do is that call `getUniqueViewId(<id as a string>)` with the exact same ID as a string on the `ProteusView` returned by `LayoutBuilder`. Then pass this id to `findViewById` the usual way. This works because, Proteus generates unique IDs which can later be referred through `findViewById`
 
-## But, wont the Java code break with layout updates ?
+## But, wont the Java code break when new layouts are pushed from server  ?
 Usually the java code refers to views defined in XMLs only through View IDs. As long you do that, the only thing to keep in mind is to not change the IDs. This is a contract between the views and java code which you have to maintain.
 
 ## Awesome, what about React Native ?
