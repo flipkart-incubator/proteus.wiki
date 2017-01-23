@@ -17,7 +17,7 @@ Yes, react native can also be an alternative to this approach. But react native 
 React native can substantially change the way you do android development. The APK size increase could also be an issue for you if you move to react.
 
 ## Okay, what about performance ?
-Performance was one of the key elements which was not compromised in Proteus. The current benchmarks show that its pretty close to `LayoutInflater`. We are working on a new version which will improve performance significantly.
+Performance was one of the key elements which was not compromised in Proteus. The current benchmarks show that its pretty close to `LayoutInflater`. We are working on a new version which will improve performance significantly by pre-compiling JSON to a binary format and saving it to disk the first time it gets downloaded. This should make it faster than the built in `LayoutInflater`
 
 ## Why JSON, why not something else ?
 JSON is ubiquitously used by most apps. In the near future, the core of Proteus will not depend on any format. JSON will be one of the formats supported out of the box, and new formats can be plugged in easily.
