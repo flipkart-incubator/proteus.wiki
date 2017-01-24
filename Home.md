@@ -20,9 +20,13 @@ Refer the [ReadMe](https://github.com/flipkart-incubator/proteus/blob/master/REA
 Layout Builder's `build` method returns a ProteusView. This is a regular Android `View` object and can be used just like one. Additionally it hosts the `ProteusViewManager` inside it which can be called using `getViewManager()` method on the view.
 
 
-Note : Every view and child views returned by Proteus will implement the `ProteusView` Interface. 
+Note : Every view and child views returned by Proteus will implement the `ProteusView` Interface. If you create your own custom view parser, make sure that the view returned by `createView()` implements this interface.
 
-# [Layout Builder Callback](Layout-Builder-Callback)
+# Layout Builder Callbacks
+Layout Builder callbacks are useful to receive callbacks during the `LayoutBuilder`'s `build()` process. This will help you handle cases where the `layout` contains a `type` which is not registered into `LayoutBuilder`. Additionally if an attribute is not handled by a `Parser` you can get those too. 
+
+Head over to [this page](Layout-Builder-Callback) for details
+
 # [Layout Parser](Layout-Parser)
 # [Image Loader](Image-Loader)
 # [Custom Views and Attributes](Custom-Views-and-Attributes)
