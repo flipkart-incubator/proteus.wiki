@@ -19,9 +19,11 @@ A proteus layout is a `json object` where `keys` are view attributes and `values
 }
 ```
 
-* **`type`**: The type of view to create.
-* **`children`**: The children of this view.
 
 Note : The value of `type` is used by `LayoutBuilder` to lookup the right `Parser` to parse the attributes. If you implement your class which extends a `WrappableParser` then make sure you register it for the right `type`
+
+
+* **`type`**: The type of view to create.
+* **`children`**: The children of this view.
 ---
 **Next: [Components](Components)**
