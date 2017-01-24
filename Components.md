@@ -1,5 +1,7 @@
 #### Supported Views and Attributes
 
+Out of the box, Proteus supports a few views and a few attributes which are listed below. We expect the open source community to make this list exhaustive, so please create a pull request if you come across an attribute or a view which is not supported. Refer [this page](Custom-Views-and-Attributes) to know how.
+
 ##### ProgressBar
 * progress
 * max
