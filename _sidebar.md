@@ -1,7 +1,7 @@
 **In-Depth Guide**
 
 * [Frequently Asked Questions](Frequently-asked-questions)
-* [Layouts](Layouts)
+* [Layout](Layouts)
     - [Supported Components](Components)
 * [Data](Data)
 * [Data Bindings](Data-Bindings)
