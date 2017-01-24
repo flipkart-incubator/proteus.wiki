@@ -12,7 +12,7 @@ Refer [Data](Data) as well as [Data Bindings](Data-Bindings) for more details.
 
 # [Proteus View](Proteus-View)
 # [Layout Builder](Layout-Builder)
-    - [Layout Builder Callback](Layout-Builder-Callback)
+# [Layout Builder Callback](Layout-Builder-Callback)
 # [Layout Parser](Layout-Parser)
 # [Image Loader](Image-Loader)
 # [Custom Views and Attributes](Custom-Views-and-Attributes)
