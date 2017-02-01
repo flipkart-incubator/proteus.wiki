@@ -23,4 +23,4 @@ Performance was one of the key elements which was not compromised in Proteus. Th
 JSON is ubiquitously used by most apps. In the near future, the core of Proteus will not depend on any format. JSON will be one of the formats supported out of the box, and new formats can be plugged in easily.
 
 ## Will there be scripting support ?
-No. Right now, scripting support is not being evaluated. [Data bindings and formatters](Data-Bindings) should solve most use cases. If these do not meet your requirements, [React-native](https://facebook.github.io/react-native/) looks like a perfect match.
+No. Right now, scripting support is being evaluated with [Mozilla Rhino](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/Rhino). [Data bindings and formatters](Data-Bindings) should solve most use cases. If these do not meet your requirements, [React-native](https://facebook.github.io/react-native/) looks like a perfect match.
