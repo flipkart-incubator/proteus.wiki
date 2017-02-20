@@ -16,6 +16,6 @@ Layout:
 Java code:
 
 ```java
-int id = layoutBuilder.getUniqueViewId("myId");
-View view = proteusView.findViewById(id);
+int id = proteusView.getViewManager().getUniqueViewId("myId");
+View view = proteusView.findViewById(id); // nullable
 ```
