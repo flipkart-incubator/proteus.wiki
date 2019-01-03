@@ -1,4 +1,5 @@
 //Load image using glide
+
 public class CircleView extends AppCompatImageView implements ProteusView {
 
     Manager viewManager;
